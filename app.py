@@ -10,7 +10,7 @@ from sklearn.metrics import accuracy_score, confusion_matrix, classification_rep
 from sklearn.model_selection import train_test_split
 from sklearn.naive_bayes import MultinomialNB
 
-DATA_PATH = Path(__file__).parent / "data" / "emails.csv"
+DATA_PATH = Path(__file__).parent / "emails.csv"
 BYLINE = "BY M VENKAT NAIK, LinkedIn, Bytexl"
 
 st.set_page_config(page_title="Naive Bayes Spam Classifier", page_icon="📧", layout="wide")
